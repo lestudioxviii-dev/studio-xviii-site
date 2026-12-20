@@ -2,5 +2,5 @@ services:
   - type: web
     name: studio-xviii
     runtime: static
-    buildCommand: "for f in assets/*.b64; do base64 -d \"$f\" > \"${f%.b64}\"; done"
+    buildCommand: "for f in assets/*.b64; do base64 -d \"$f\" > \"${f%.b64}\"; done && ls -l assets"
     staticPublishPath: .
